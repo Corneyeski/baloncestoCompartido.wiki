@@ -1,3 +1,4 @@
 Welcome to the baloncestoCompartido wiki!
 
-![](https://jhipster.github.io/images/logo/logo-jhipster-drink-coffee.png)
+![](https://drive.google.com/file/d/0ByjsEUxzAMMjbGxQTHd1UmZzdVk/view?usp=sharing)
+
